@@ -16,7 +16,7 @@ A responsive single-page app for discovering campus clubs, learning about upcomi
 
 ## Tech stack
 
-- React 18 + functional components and Hooks
+- React 19 + functional components and Hooks
 - Vite
 - React Router
 - Tailwind CSS
